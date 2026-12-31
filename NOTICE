@@ -1,0 +1,21 @@
+LEAP fine-tune
+
+This repository modifies, and its released models are modified versions of, the LEAP eye
+landmark model from EyeTrackVR:
+
+  Work:      pfld-sim.onnx ("LEAP"), EyeTrackVR, eyetrackapp/assets/models/
+  Source:    https://github.com/EyeTrackVR/EyeTrackVR
+  SHA-256:   517fde97c0c5f951bfce396b6bc64c24b695a0558f3797766ad0bc9158db0408
+  Copyright: Copyright (c) EyeTrackVR. LEAP algorithm app implementation by Prohurtz.
+  Licence:   Babble Software Distribution License 1.0 (see LICENSE)
+
+Changes made here: the model's weights are fine-tuned on new eye images taken by a
+side-mounted camera. Each released model's ONNX metadata ("modified_from",
+"modification") states that it is a modified version and what was changed.
+
+This repository, its code and its models are distributed under the Babble Software
+Distribution License 1.0 only. They are for non-commercial use, and may not be
+integrated into or combined with any hardware product or device that is sold, offered
+for sale, or otherwise monetized (licence section 10).
+
+This project is not affiliated with, endorsed by, or supported by EyeTrackVR.

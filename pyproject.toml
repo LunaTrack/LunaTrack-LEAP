@@ -1,0 +1,28 @@
+[project]
+name = "leap-finetune"
+version = "0.1.0"
+description = "Fine-tuning tools for EyeTrackVR's LEAP eye model on side-camera recordings"
+license = { file = "LICENSE" }
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.3",
+    "opencv-python-headless>=4.12",
+    "onnx>=1.19",
+    "onnxruntime>=1.23",
+    "onnx2torch>=1.5.15",
+    "torch>=2.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

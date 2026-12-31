@@ -1,0 +1,12 @@
+# Models, recordings, labels and training output.
+/models/
+/data/
+/runs/
+*.onnx
+*.pt
+*.npy
+*.npz
+
+.venv*/
+__pycache__/
+.pytest_cache/
